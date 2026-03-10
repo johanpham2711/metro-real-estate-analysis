@@ -1,0 +1,201 @@
+title,price_vnd,price_per_m2_vnd,area_m2,property_type,address,district,listing_date,latitude,longitude
+"Bán apartment Ngo Truong Chinh, Ha Dong, 92m2",9300000000.0,101000000.0,92.0,apartment,"190 Ngo Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2025-12-31,20.959891,105.766932
+"Bán apartment Ngo Khuat Duy Tien, Dong Da, 53m2",5300000000.0,100000000.0,53.0,apartment,"51 Ngo Khuat Duy Tien, Dong Da, Hà Nội",Dong Da,2025-12-17,21.023224,105.821254
+"Bán house Pho Thai Ha, Ha Dong, 180m2",21200000000.0,118000000.0,180.0,house,"109 Pho Thai Ha, Ha Dong, Hà Nội",Ha Dong,2026-01-26,20.95836,105.750764
+"Bán house Hem Quang Trung, Thanh Xuan, 116m2",8199999999.999999,71000000.0,116.0,house,"92 Hem Quang Trung, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-25,20.997744,105.816658
+"Bán house Hem Quang Trung, Ha Dong, 147m2",26000000000.0,177000000.0,147.0,house,"142 Hem Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-02-01,20.965116,105.766348
+"Bán house Ngo Truong Chinh, Ha Dong, 177m2",16899999999.999998,95000000.0,177.0,house,"59 Ngo Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-02-01,20.963948,105.767894
+"Bán land Duong Le Van Luong, Dong Da, 127m2",14500000000.0,114000000.0,127.0,land,"95 Duong Le Van Luong, Dong Da, Hà Nội",Dong Da,2026-01-24,21.025343,105.827932
+"Bán villa Pho Khuat Duy Tien, Thanh Xuan, 195m2",12900000000.0,66000000.0,195.0,villa,"187 Pho Khuat Duy Tien, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-07,21.008561,105.820115
+"Bán apartment Duong Nguyen Trai, Dong Da, 193m2",36300000000.0,188000000.0,193.0,apartment,"59 Duong Nguyen Trai, Dong Da, Hà Nội",Dong Da,2026-03-06,21.013498,105.82016
+"Bán apartment Hem To Hieu, Thanh Xuan, 175m2",21800000000.0,125000000.0,175.0,apartment,"165 Hem To Hieu, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-11,20.991209,105.80203
+"Bán townhouse Hem Le Thanh Nghi, Dong Da, 173m2",31100000000.0,180000000.0,173.0,townhouse,"103 Hem Le Thanh Nghi, Dong Da, Hà Nội",Dong Da,2026-01-23,21.011919,105.819973
+"Bán house Ngo Le Van Luong, Thanh Xuan, 156m2",10600000000.0,68000000.0,156.0,house,"161 Ngo Le Van Luong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-18,21.011179,105.815607
+"Bán villa Duong Khuat Duy Tien, Ha Dong, 127m2",20600000000.0,162000000.0,127.0,villa,"3 Duong Khuat Duy Tien, Ha Dong, Hà Nội",Ha Dong,2025-12-13,20.962377,105.761508
+"Bán house Duong To Hieu, Ha Dong, 98m2",12600000000.0,128000000.0,98.0,house,"41 Duong To Hieu, Ha Dong, Hà Nội",Ha Dong,2026-01-11,20.954916,105.756078
+"Bán apartment Ngo Truong Chinh, Dong Da, 97m2",16100000000.000002,166000000.0,97.0,apartment,"77 Ngo Truong Chinh, Dong Da, Hà Nội",Dong Da,2025-12-19,21.032131,105.836307
+"Bán villa Ngo Le Thanh Nghi, Ha Dong, 71m2",12900000000.0,181000000.0,71.0,villa,"83 Ngo Le Thanh Nghi, Ha Dong, Hà Nội",Ha Dong,2026-01-07,20.971872,105.775223
+"Bán house Pho Le Thanh Nghi, Dong Da, 108m2",11500000000.0,106000000.0,108.0,house,"21 Pho Le Thanh Nghi, Dong Da, Hà Nội",Dong Da,2026-02-28,21.025395,105.832204
+"Bán apartment Hem Khuat Duy Tien, Ha Dong, 166m2",13200000000.0,79000000.0,166.0,apartment,"43 Hem Khuat Duy Tien, Ha Dong, Hà Nội",Ha Dong,2026-02-05,20.957888,105.749554
+"Bán apartment Duong To Hieu, Ha Dong, 84m2",15200000000.0,181000000.0,84.0,apartment,"172 Duong To Hieu, Ha Dong, Hà Nội",Ha Dong,2025-12-17,20.973979,105.777385
+"Bán apartment Ngo Nguyen Xi, Thanh Xuan, 60m2",6700000000.0,112000000.0,60.0,apartment,"6 Ngo Nguyen Xi, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-25,20.991505,105.805641
+"Bán apartment Ngo Nguyen Trai, Ha Dong, 48m2",3000000000.0,62000000.0,48.0,apartment,"85 Ngo Nguyen Trai, Ha Dong, Hà Nội",Ha Dong,2026-03-01,20.968841,105.775762
+"Bán apartment Hem Tran Phu, Ha Dong, 84m2",15200000000.0,181000000.0,84.0,apartment,"122 Hem Tran Phu, Ha Dong, Hà Nội",Ha Dong,2026-01-17,20.968904,105.779352
+"Bán land Hem Thai Ha, Thanh Xuan, 120m2",18000000000.0,150000000.0,120.0,land,"14 Hem Thai Ha, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-14,21.003955,105.819772
+"Bán house Pho Tran Phu, Ha Dong, 133m2",16800000000.0,126000000.0,133.0,house,"49 Pho Tran Phu, Ha Dong, Hà Nội",Ha Dong,2026-01-01,20.966873,105.761787
+"Bán house Hem Khuat Duy Tien, Ha Dong, 148m2",15800000000.0,107000000.0,148.0,house,"26 Hem Khuat Duy Tien, Ha Dong, Hà Nội",Ha Dong,2026-03-04,20.972121,105.784468
+"Bán apartment Hem Pham Van Dong, Ha Dong, 53m2",5400000000.0,102000000.0,53.0,apartment,"124 Hem Pham Van Dong, Ha Dong, Hà Nội",Ha Dong,2026-02-11,20.966994,105.767688
+"Bán townhouse Hem Hoang Dao Thuy, Nam Tu Liem, 30m2",4200000000.0,140000000.0,30.0,townhouse,"109 Hem Hoang Dao Thuy, Nam Tu Liem, Hà Nội",Nam Tu Liem,2025-12-11,20.98872,105.795817
+"Bán apartment Duong Tran Phu, Ha Dong, 154m2",13000000000.0,85000000.0,154.0,apartment,"15 Duong Tran Phu, Ha Dong, Hà Nội",Ha Dong,2025-12-26,20.961963,105.753446
+"Bán villa Hem Khuat Duy Tien, Ha Dong, 44m2",2700000000.0,61000000.0,44.0,villa,"136 Hem Khuat Duy Tien, Ha Dong, Hà Nội",Ha Dong,2026-02-18,20.958338,105.754984
+"Bán villa Ngo Truong Chinh, Dong Da, 77m2",4800000000.0,62000000.0,77.0,villa,"61 Ngo Truong Chinh, Dong Da, Hà Nội",Dong Da,2026-01-18,21.032186,105.829941
+"Bán villa Ngo To Hieu, Dong Da, 178m2",10200000000.0,57000000.0,178.0,villa,"169 Ngo To Hieu, Dong Da, Hà Nội",Dong Da,2025-12-26,21.026033,105.825557
+"Bán apartment Duong To Hieu, Ha Dong, 82m2",10300000000.0,125000000.0,82.0,apartment,"34 Duong To Hieu, Ha Dong, Hà Nội",Ha Dong,2025-12-15,20.967182,105.773478
+"Bán land Ngo Quang Trung, Ha Dong, 48m2",2400000000.0,50000000.0,48.0,land,"138 Ngo Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-02-11,20.9614,105.763529
+"Bán townhouse Duong Le Van Luong, Ha Dong, 47m2",5000000000.0,106000000.0,47.0,townhouse,"113 Duong Le Van Luong, Ha Dong, Hà Nội",Ha Dong,2025-12-31,20.969122,105.781466
+"Bán house Duong Truong Chinh, Ha Dong, 197m2",34500000000.0,175000000.0,197.0,house,"27 Duong Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-02-21,20.95642,105.756871
+"Bán townhouse Duong Le Thanh Nghi, Thanh Xuan, 171m2",14200000000.0,83000000.0,171.0,townhouse,"54 Duong Le Thanh Nghi, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-26,20.997423,105.809856
+"Bán townhouse Ngo Quang Trung, Thanh Xuan, 159m2",26600000000.0,167000000.0,159.0,townhouse,"163 Ngo Quang Trung, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-15,21.0087,105.821323
+"Bán apartment Hem Khuat Duy Tien, Thanh Xuan, 63m2",7000000000.0,111000000.0,63.0,apartment,"181 Hem Khuat Duy Tien, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-15,20.996853,105.811668
+"Bán house Duong Le Thanh Nghi, Ha Dong, 68m2",11900000000.0,175000000.0,68.0,house,"142 Duong Le Thanh Nghi, Ha Dong, Hà Nội",Ha Dong,2026-02-20,20.967077,105.774602
+"Bán apartment Pho Truong Chinh, Nam Tu Liem, 40m2",5400000000.0,134000000.0,40.0,apartment,"27 Pho Truong Chinh, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-01-24,20.98252,105.796966
+"Bán apartment Pho Le Van Luong, Ha Dong, 188m2",16000000000.0,85000000.0,188.0,apartment,"106 Pho Le Van Luong, Ha Dong, Hà Nội",Ha Dong,2026-03-07,20.974073,105.777251
+"Bán townhouse Pho Thai Ha, Dong Da, 135m2",14700000000.0,109000000.0,135.0,townhouse,"28 Pho Thai Ha, Dong Da, Hà Nội",Dong Da,2026-01-21,21.015693,105.820657
+"Bán townhouse Pho Tran Phu, Dong Da, 147m2",19400000000.0,132000000.0,147.0,townhouse,"7 Pho Tran Phu, Dong Da, Hà Nội",Dong Da,2025-12-16,21.031369,105.831079
+"Bán townhouse Hem Truong Chinh, Thanh Xuan, 47m2",5500000000.0,118000000.0,47.0,townhouse,"138 Hem Truong Chinh, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-27,21.006388,105.816729
+"Bán townhouse Ngo Quang Trung, Dong Da, 75m2",13800000000.0,184000000.0,75.0,townhouse,"153 Ngo Quang Trung, Dong Da, Hà Nội",Dong Da,2026-01-14,21.025423,105.837063
+"Bán house Hem Le Thanh Nghi, Thanh Xuan, 185m2",32200000000.000004,174000000.0,185.0,house,"49 Hem Le Thanh Nghi, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-06,20.993828,105.804009
+"Bán townhouse Hem Quang Trung, Dong Da, 167m2",15800000000.0,94000000.0,167.0,townhouse,"171 Hem Quang Trung, Dong Da, Hà Nội",Dong Da,2026-01-27,21.03017,105.829314
+"Bán townhouse Hem Nguyen Xi, Ha Dong, 106m2",18200000000.0,171000000.0,106.0,townhouse,"104 Hem Nguyen Xi, Ha Dong, Hà Nội",Ha Dong,2025-12-11,20.965511,105.772784
+"Bán apartment Duong To Hieu, Thanh Xuan, 200m2",28600000000.0,143000000.0,200.0,apartment,"141 Duong To Hieu, Thanh Xuan, Hà Nội",Thanh Xuan,2026-03-10,21.000935,105.810535
+"Bán land Hem Pham Van Dong, Thanh Xuan, 178m2",22900000000.0,129000000.0,178.0,land,"173 Hem Pham Van Dong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-11,20.998795,105.812439
+"Bán townhouse Duong Quang Trung, Ha Dong, 73m2",5000000000.0,69000000.0,73.0,townhouse,"193 Duong Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-02-08,20.970785,105.781209
+"Bán house Pho Pham Van Dong, Ha Dong, 67m2",3600000000.0,54000000.0,67.0,house,"157 Pho Pham Van Dong, Ha Dong, Hà Nội",Ha Dong,2026-03-01,20.961483,105.767453
+"Bán land Hem Tran Phu, Ha Dong, 79m2",11500000000.0,145000000.0,79.0,land,"38 Hem Tran Phu, Ha Dong, Hà Nội",Ha Dong,2025-12-17,20.974316,105.788038
+"Bán apartment Pho Thai Ha, Ha Dong, 57m2",8400000000.0,148000000.0,57.0,apartment,"133 Pho Thai Ha, Ha Dong, Hà Nội",Ha Dong,2026-01-10,20.954044,105.755008
+"Bán apartment Hem Truong Chinh, Dong Da, 61m2",9800000000.0,160000000.0,61.0,apartment,"136 Hem Truong Chinh, Dong Da, Hà Nội",Dong Da,2025-12-29,21.028959,105.83664
+"Bán land Hem Le Van Luong, Ha Dong, 143m2",24700000000.0,173000000.0,143.0,land,"191 Hem Le Van Luong, Ha Dong, Hà Nội",Ha Dong,2026-01-09,20.965538,105.772042
+"Bán villa Hem Truong Chinh, Ha Dong, 193m2",22200000000.0,115000000.0,193.0,villa,"62 Hem Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-02-03,20.973074,105.784978
+"Bán townhouse Ngo Le Van Luong, Ha Dong, 99m2",12600000000.0,128000000.0,99.0,townhouse,"39 Ngo Le Van Luong, Ha Dong, Hà Nội",Ha Dong,2026-02-09,20.97162,105.785286
+"Bán land Duong Khuat Duy Tien, Nam Tu Liem, 46m2",6900000000.0,151000000.0,46.0,land,"120 Duong Khuat Duy Tien, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-01-16,20.987052,105.800151
+"Bán villa Hem Pham Van Dong, Dong Da, 179m2",9500000000.0,53000000.0,179.0,villa,"2 Hem Pham Van Dong, Dong Da, Hà Nội",Dong Da,2026-01-24,21.026155,105.832661
+"Bán villa Pho Pham Van Dong, Thanh Xuan, 137m2",24400000000.0,178000000.0,137.0,villa,"57 Pho Pham Van Dong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-04,21.002528,105.815828
+"Bán land Pho Le Thanh Nghi, Nam Tu Liem, 133m2",12100000000.0,91000000.0,133.0,land,"137 Pho Le Thanh Nghi, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-03-07,20.985385,105.797611
+"Bán apartment Hem Le Van Luong, Nam Tu Liem, 51m2",7900000000.0,156000000.0,51.0,apartment,"13 Hem Le Van Luong, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-02-05,20.986235,105.799804
+"Bán townhouse Hem Hoang Dao Thuy, Nam Tu Liem, 116m2",16700000000.0,144000000.0,116.0,townhouse,"21 Hem Hoang Dao Thuy, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-01-09,20.984119,105.798138
+"Bán house Ngo Nguyen Trai, Dong Da, 119m2",12000000000.0,101000000.0,119.0,house,"64 Ngo Nguyen Trai, Dong Da, Hà Nội",Dong Da,2026-02-13,21.030492,105.829717
+"Bán villa Pho Pham Van Dong, Dong Da, 151m2",11600000000.0,77000000.0,151.0,villa,"180 Pho Pham Van Dong, Dong Da, Hà Nội",Dong Da,2026-02-06,21.029471,105.831208
+"Bán townhouse Ngo Le Thanh Nghi, Thanh Xuan, 59m2",5200000000.0,88000000.0,59.0,townhouse,"7 Ngo Le Thanh Nghi, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-30,20.989342,105.806358
+"Bán house Pho Quang Trung, Ha Dong, 131m2",12400000000.0,95000000.0,131.0,house,"179 Pho Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-01-31,20.968419,105.773665
+"Bán townhouse Hem Truong Chinh, Ha Dong, 174m2",10000000000.0,58000000.0,174.0,townhouse,"95 Hem Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-03-02,20.963803,105.761968
+"Bán house Hem Nguyen Xi, Ha Dong, 137m2",22800000000.0,166000000.0,137.0,house,"163 Hem Nguyen Xi, Ha Dong, Hà Nội",Ha Dong,2026-01-11,20.97218,105.774101
+"Bán villa Hem Pham Van Dong, Ha Dong, 163m2",18300000000.0,112000000.0,163.0,villa,"112 Hem Pham Van Dong, Ha Dong, Hà Nội",Ha Dong,2025-12-25,20.955224,105.750409
+"Bán land Pho Pham Van Dong, Thanh Xuan, 52m2",6100000000.0,117000000.0,52.0,land,"146 Pho Pham Van Dong, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-22,20.999078,105.810964
+"Bán land Pho Nguyen Xi, Ha Dong, 113m2",10300000000.0,92000000.0,113.0,land,"67 Pho Nguyen Xi, Ha Dong, Hà Nội",Ha Dong,2026-01-26,20.962032,105.76123
+"Bán house Pho Quang Trung, Thanh Xuan, 100m2",18300000000.0,183000000.0,100.0,house,"62 Pho Quang Trung, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-17,21.003543,105.814609
+"Bán land Ngo Quang Trung, Ha Dong, 151m2",25800000000.0,171000000.0,151.0,land,"76 Ngo Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-02-10,20.975441,105.784923
+"Bán land Duong To Hieu, Nam Tu Liem, 178m2",24800000000.0,139000000.0,178.0,land,"191 Duong To Hieu, Nam Tu Liem, Hà Nội",Nam Tu Liem,2025-12-30,20.987034,105.79695
+"Bán apartment Ngo Thai Ha, Thanh Xuan, 108m2",12100000000.0,112000000.0,108.0,apartment,"50 Ngo Thai Ha, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-29,20.990814,105.80513
+"Bán apartment Hem Hoang Dao Thuy, Dong Da, 77m2",7200000000.0,93000000.0,77.0,apartment,"186 Hem Hoang Dao Thuy, Dong Da, Hà Nội",Dong Da,2025-12-25,21.024443,105.828607
+"Bán apartment Duong Le Van Luong, Ha Dong, 79m2",9400000000.0,119000000.0,79.0,apartment,"78 Duong Le Van Luong, Ha Dong, Hà Nội",Ha Dong,2026-03-09,20.971774,105.781844
+"Bán townhouse Pho Truong Chinh, Ha Dong, 43m2",8000000000.0,187000000.0,43.0,townhouse,"193 Pho Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-01-07,20.958273,105.751194
+"Bán land Duong Le Van Luong, Dong Da, 150m2",24800000000.0,165000000.0,150.0,land,"14 Duong Le Van Luong, Dong Da, Hà Nội",Dong Da,2026-02-06,21.025482,105.825593
+"Bán villa Ngo Le Van Luong, Ha Dong, 155m2",9800000000.0,63000000.0,155.0,villa,"39 Ngo Le Van Luong, Ha Dong, Hà Nội",Ha Dong,2025-12-28,20.971913,105.783523
+"Bán villa Pho Khuat Duy Tien, Thanh Xuan, 172m2",25300000000.0,147000000.0,172.0,villa,"98 Pho Khuat Duy Tien, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-12,20.997181,105.810986
+"Bán villa Ngo Le Thanh Nghi, Ha Dong, 139m2",17400000000.0,125000000.0,139.0,villa,"190 Ngo Le Thanh Nghi, Ha Dong, Hà Nội",Ha Dong,2026-02-26,20.973379,105.787708
+"Bán apartment Pho Khuat Duy Tien, Thanh Xuan, 50m2",4400000000.0,87000000.0,50.0,apartment,"20 Pho Khuat Duy Tien, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-18,21.008204,105.816617
+"Bán house Pho Hoang Dao Thuy, Dong Da, 150m2",18200000000.0,121000000.0,150.0,house,"181 Pho Hoang Dao Thuy, Dong Da, Hà Nội",Dong Da,2026-02-02,21.027768,105.834815
+"Bán villa Pho To Hieu, Ha Dong, 89m2",9700000000.0,109000000.0,89.0,villa,"30 Pho To Hieu, Ha Dong, Hà Nội",Ha Dong,2025-12-31,20.960877,105.749569
+"Bán house Pho Hoang Dao Thuy, Thanh Xuan, 66m2",4300000000.0,65000000.0,66.0,house,"153 Pho Hoang Dao Thuy, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-28,21.008381,105.821767
+"Bán townhouse Hem Pham Van Dong, Thanh Xuan, 107m2",16200000000.0,152000000.0,107.0,townhouse,"21 Hem Pham Van Dong, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-24,21.000013,105.81275
+"Bán house Ngo Tran Phu, Dong Da, 184m2",19900000000.0,108000000.0,184.0,house,"173 Ngo Tran Phu, Dong Da, Hà Nội",Dong Da,2025-12-27,21.031615,105.835176
+"Bán house Pho Pham Van Dong, Ha Dong, 98m2",17800000000.0,182000000.0,98.0,house,"133 Pho Pham Van Dong, Ha Dong, Hà Nội",Ha Dong,2025-12-17,20.970606,105.773997
+"Bán land Ngo Pham Van Dong, Ha Dong, 179m2",27100000000.0,151000000.0,179.0,land,"90 Ngo Pham Van Dong, Ha Dong, Hà Nội",Ha Dong,2026-01-17,20.978329,105.784452
+"Bán land Hem Hoang Dao Thuy, Thanh Xuan, 71m2",9100000000.0,128000000.0,71.0,land,"170 Hem Hoang Dao Thuy, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-18,20.990568,105.802337
+"Bán house Hem Khuat Duy Tien, Ha Dong, 94m2",11500000000.0,122000000.0,94.0,house,"1 Hem Khuat Duy Tien, Ha Dong, Hà Nội",Ha Dong,2025-12-16,20.967294,105.774704
+"Bán villa Hem Truong Chinh, Ha Dong, 162m2",22200000000.0,137000000.0,162.0,villa,"114 Hem Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-03-04,20.970696,105.774434
+"Bán land Ngo Nguyen Trai, Thanh Xuan, 103m2",15900000000.0,154000000.0,103.0,land,"162 Ngo Nguyen Trai, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-23,21.005336,105.815548
+"Bán land Ngo Tran Phu, Thanh Xuan, 33m2",6100000000.0,185000000.0,33.0,land,"30 Ngo Tran Phu, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-10,21.008878,105.816986
+"Bán townhouse Hem Pham Van Dong, Dong Da, 104m2",18000000000.0,173000000.0,104.0,townhouse,"121 Hem Pham Van Dong, Dong Da, Hà Nội",Dong Da,2026-02-07,21.023682,105.822232
+"Bán apartment Ngo Hoang Dao Thuy, Ha Dong, 183m2",32500000000.0,178000000.0,183.0,apartment,"198 Ngo Hoang Dao Thuy, Ha Dong, Hà Nội",Ha Dong,2026-01-16,20.97541,105.786069
+"Bán townhouse Hem Le Van Luong, Thanh Xuan, 30m2",3500000000.0,117000000.0,30.0,townhouse,"115 Hem Le Van Luong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-01,20.995474,105.805562
+"Bán land Duong Tran Phu, Ha Dong, 169m2",24200000000.0,143000000.0,169.0,land,"179 Duong Tran Phu, Ha Dong, Hà Nội",Ha Dong,2026-02-08,20.973761,105.787415
+"Bán townhouse Hem Thai Ha, Ha Dong, 135m2",7900000000.0,59000000.0,135.0,townhouse,"98 Hem Thai Ha, Ha Dong, Hà Nội",Ha Dong,2026-01-20,20.966064,105.772848
+"Bán house Pho Khuat Duy Tien, Ha Dong, 68m2",11500000000.0,169000000.0,68.0,house,"152 Pho Khuat Duy Tien, Ha Dong, Hà Nội",Ha Dong,2026-01-27,20.965339,105.766216
+"Bán house Pho To Hieu, Dong Da, 164m2",26200000000.0,160000000.0,164.0,house,"168 Pho To Hieu, Dong Da, Hà Nội",Dong Da,2026-02-19,21.025494,105.824522
+"Bán house Duong Truong Chinh, Dong Da, 116m2",16800000000.0,145000000.0,116.0,house,"137 Duong Truong Chinh, Dong Da, Hà Nội",Dong Da,2026-01-21,21.022256,105.828754
+"Bán house Ngo Tran Phu, Thanh Xuan, 154m2",27800000000.0,180000000.0,154.0,house,"162 Ngo Tran Phu, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-13,20.993014,105.8086
+"Bán house Hem Le Van Luong, Thanh Xuan, 141m2",9900000000.0,70000000.0,141.0,house,"178 Hem Le Van Luong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-31,21.004479,105.814974
+"Bán townhouse Hem Le Van Luong, Dong Da, 105m2",13900000000.0,132000000.0,105.0,townhouse,"63 Hem Le Van Luong, Dong Da, Hà Nội",Dong Da,2026-01-02,21.024868,105.835669
+"Bán house Hem Le Thanh Nghi, Nam Tu Liem, 73m2",6700000000.0,91000000.0,73.0,house,"175 Hem Le Thanh Nghi, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-02-08,20.986027,105.80084
+"Bán land Duong Truong Chinh, Ha Dong, 148m2",15900000000.0,108000000.0,148.0,land,"3 Duong Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-01-10,20.978303,105.784145
+"Bán villa Duong Truong Chinh, Thanh Xuan, 143m2",18900000000.0,132000000.0,143.0,villa,"109 Duong Truong Chinh, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-12,21.001921,105.810264
+"Bán house Pho To Hieu, Thanh Xuan, 128m2",21700000000.0,170000000.0,128.0,house,"147 Pho To Hieu, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-24,21.000155,105.811417
+"Bán townhouse Ngo Le Thanh Nghi, Ha Dong, 35m2",5100000000.0,146000000.0,35.0,townhouse,"176 Ngo Le Thanh Nghi, Ha Dong, Hà Nội",Ha Dong,2026-03-04,20.965367,105.771594
+"Bán villa Duong Tran Phu, Ha Dong, 103m2",10600000000.0,103000000.0,103.0,villa,"163 Duong Tran Phu, Ha Dong, Hà Nội",Ha Dong,2026-02-14,20.968961,105.772663
+"Bán house Ngo Hoang Dao Thuy, Ha Dong, 198m2",16100000000.000002,81000000.0,198.0,house,"113 Ngo Hoang Dao Thuy, Ha Dong, Hà Nội",Ha Dong,2026-03-06,20.965005,105.772045
+"Bán land Pho Tran Phu, Ha Dong, 105m2",13400000000.0,128000000.0,105.0,land,"34 Pho Tran Phu, Ha Dong, Hà Nội",Ha Dong,2025-12-31,20.965919,105.767051
+"Bán land Duong Thai Ha, Thanh Xuan, 72m2",8000000000.0,111000000.0,72.0,land,"87 Duong Thai Ha, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-24,20.992247,105.808808
+"Bán villa Duong Quang Trung, Ha Dong, 87m2",12200000000.0,141000000.0,87.0,villa,"102 Duong Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-03-09,20.978703,105.784126
+"Bán land Duong Quang Trung, Thanh Xuan, 97m2",19200000000.0,198000000.0,97.0,land,"173 Duong Quang Trung, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-09,21.000793,105.812638
+"Bán villa Pho Truong Chinh, Ha Dong, 173m2",21400000000.0,124000000.0,173.0,villa,"17 Pho Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2025-12-19,20.9712,105.790074
+"Bán apartment Ngo Nguyen Trai, Ha Dong, 134m2",10000000000.0,75000000.0,134.0,apartment,"78 Ngo Nguyen Trai, Ha Dong, Hà Nội",Ha Dong,2026-01-06,20.978275,105.785418
+"Bán land Duong Truong Chinh, Dong Da, 64m2",8900000000.0,139000000.0,64.0,land,"191 Duong Truong Chinh, Dong Da, Hà Nội",Dong Da,2025-12-11,21.019278,105.828098
+"Bán house Hem Le Thanh Nghi, Ha Dong, 69m2",10500000000.0,152000000.0,69.0,house,"105 Hem Le Thanh Nghi, Ha Dong, Hà Nội",Ha Dong,2026-02-03,20.970353,105.779938
+"Bán townhouse Ngo Truong Chinh, Dong Da, 143m2",15100000000.0,106000000.0,143.0,townhouse,"95 Ngo Truong Chinh, Dong Da, Hà Nội",Dong Da,2025-12-31,21.030022,105.831038
+"Bán land Ngo Truong Chinh, Ha Dong, 78m2",6200000000.0,79000000.0,78.0,land,"55 Ngo Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2025-12-18,20.961869,105.764185
+"Bán apartment Pho Quang Trung, Ha Dong, 115m2",12300000000.0,107000000.0,115.0,apartment,"196 Pho Quang Trung, Ha Dong, Hà Nội",Ha Dong,2025-12-30,20.963777,105.761171
+"Bán apartment Ngo Hoang Dao Thuy, Thanh Xuan, 89m2",11600000000.0,130000000.0,89.0,apartment,"38 Ngo Hoang Dao Thuy, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-22,21.007891,105.821004
+"Bán apartment Ngo Nguyen Xi, Ha Dong, 199m2",10600000000.0,53000000.0,199.0,apartment,"61 Ngo Nguyen Xi, Ha Dong, Hà Nội",Ha Dong,2025-12-25,20.969005,105.775396
+"Bán villa Ngo Thai Ha, Thanh Xuan, 62m2",9100000000.0,147000000.0,62.0,villa,"17 Ngo Thai Ha, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-09,20.988126,105.803623
+"Bán villa Pho Le Thanh Nghi, Ha Dong, 57m2",9200000000.0,161000000.0,57.0,villa,"12 Pho Le Thanh Nghi, Ha Dong, Hà Nội",Ha Dong,2025-12-16,20.977224,105.787106
+"Bán land Hem To Hieu, Ha Dong, 37m2",2300000000.0,63000000.0,37.0,land,"176 Hem To Hieu, Ha Dong, Hà Nội",Ha Dong,2026-02-25,20.969413,105.779147
+"Bán villa Pho Quang Trung, Ha Dong, 50m2",6400000000.0,129000000.0,50.0,villa,"33 Pho Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-02-03,20.976699,105.786548
+"Bán villa Duong Pham Van Dong, Ha Dong, 113m2",16399999999.999998,145000000.0,113.0,villa,"130 Duong Pham Van Dong, Ha Dong, Hà Nội",Ha Dong,2025-12-23,20.968065,105.770387
+"Bán apartment Hem Pham Van Dong, Nam Tu Liem, 197m2",35700000000.0,181000000.0,197.0,apartment,"59 Hem Pham Van Dong, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-01-17,20.982293,105.800114
+"Bán land Duong Truong Chinh, Thanh Xuan, 54m2",6800000000.0,125000000.0,54.0,land,"66 Duong Truong Chinh, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-22,20.994619,105.80469
+"Bán house Hem Quang Trung, Dong Da, 53m2",3700000000.0,70000000.0,53.0,house,"191 Hem Quang Trung, Dong Da, Hà Nội",Dong Da,2026-01-22,21.015295,105.821794
+"Bán townhouse Ngo To Hieu, Dong Da, 173m2",33000000000.0,191000000.0,173.0,townhouse,"91 Ngo To Hieu, Dong Da, Hà Nội",Dong Da,2025-12-15,21.014251,105.822692
+"Bán townhouse Ngo Le Thanh Nghi, Nam Tu Liem, 103m2",12600000000.0,123000000.0,103.0,townhouse,"130 Ngo Le Thanh Nghi, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-02-11,20.988445,105.800268
+"Bán villa Duong Quang Trung, Dong Da, 57m2",7600000000.0,134000000.0,57.0,villa,"196 Duong Quang Trung, Dong Da, Hà Nội",Dong Da,2026-02-03,21.015054,105.819794
+"Bán house Duong Nguyen Trai, Ha Dong, 173m2",32200000000.000004,186000000.0,173.0,house,"47 Duong Nguyen Trai, Ha Dong, Hà Nội",Ha Dong,2026-02-04,20.964809,105.769433
+"Bán apartment Pho Le Thanh Nghi, Ha Dong, 119m2",5700000000.0,48000000.0,119.0,apartment,"169 Pho Le Thanh Nghi, Ha Dong, Hà Nội",Ha Dong,2026-01-18,20.960099,105.756372
+"Bán villa Pho To Hieu, Dong Da, 37m2",2600000000.0,70000000.0,37.0,villa,"108 Pho To Hieu, Dong Da, Hà Nội",Dong Da,2026-01-11,21.019635,105.826065
+"Bán villa Ngo Nguyen Trai, Thanh Xuan, 113m2",21100000000.0,186000000.0,113.0,villa,"40 Ngo Nguyen Trai, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-18,20.989259,105.803993
+"Bán land Hem To Hieu, Ha Dong, 143m2",21000000000.0,147000000.0,143.0,land,"70 Hem To Hieu, Ha Dong, Hà Nội",Ha Dong,2026-02-11,20.963398,105.766653
+"Bán villa Duong Nguyen Trai, Ha Dong, 102m2",17000000000.0,167000000.0,102.0,villa,"57 Duong Nguyen Trai, Ha Dong, Hà Nội",Ha Dong,2026-01-19,20.967911,105.777439
+"Bán townhouse Duong Nguyen Xi, Ha Dong, 84m2",6700000000.0,80000000.0,84.0,townhouse,"31 Duong Nguyen Xi, Ha Dong, Hà Nội",Ha Dong,2026-03-10,20.963438,105.767635
+"Bán apartment Duong Quang Trung, Ha Dong, 127m2",22500000000.0,177000000.0,127.0,apartment,"102 Duong Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-03-05,20.976976,105.784406
+"Bán land Hem Thai Ha, Nam Tu Liem, 110m2",20100000000.0,182000000.0,110.0,land,"164 Hem Thai Ha, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-01-16,20.98165,105.801869
+"Bán villa Hem Thai Ha, Thanh Xuan, 113m2",9800000000.0,86000000.0,113.0,villa,"93 Hem Thai Ha, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-27,20.997421,105.809167
+"Bán villa Ngo To Hieu, Nam Tu Liem, 180m2",26000000000.0,144000000.0,180.0,villa,"80 Ngo To Hieu, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-01-26,20.988256,105.796447
+"Bán villa Pho Nguyen Xi, Thanh Xuan, 160m2",12100000000.0,76000000.0,160.0,villa,"90 Pho Nguyen Xi, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-18,21.005865,105.815845
+"Bán villa Pho Truong Chinh, Dong Da, 80m2",7100000000.0,89000000.0,80.0,villa,"20 Pho Truong Chinh, Dong Da, Hà Nội",Dong Da,2026-02-16,21.01169,105.819172
+"Bán villa Duong Truong Chinh, Ha Dong, 178m2",28600000000.0,161000000.0,178.0,villa,"81 Duong Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-02-19,20.962953,105.767036
+"Bán villa Ngo Nguyen Xi, Ha Dong, 107m2",12300000000.0,115000000.0,107.0,villa,"130 Ngo Nguyen Xi, Ha Dong, Hà Nội",Ha Dong,2026-03-01,20.971546,105.786538
+"Bán house Ngo Le Thanh Nghi, Thanh Xuan, 124m2",14700000000.0,118000000.0,124.0,house,"153 Ngo Le Thanh Nghi, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-05,21.000194,105.809301
+"Bán villa Pho Nguyen Xi, Nam Tu Liem, 40m2",6600000000.0,164000000.0,40.0,villa,"155 Pho Nguyen Xi, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-01-09,20.985202,105.798935
+"Bán house Pho Nguyen Trai, Ha Dong, 56m2",7200000000.0,128000000.0,56.0,house,"64 Pho Nguyen Trai, Ha Dong, Hà Nội",Ha Dong,2025-12-10,20.968207,105.774495
+"Bán townhouse Duong Hoang Dao Thuy, Ha Dong, 186m2",16000000000.0,86000000.0,186.0,townhouse,"100 Duong Hoang Dao Thuy, Ha Dong, Hà Nội",Ha Dong,2026-01-17,20.978928,105.787193
+"Bán house Duong Quang Trung, Thanh Xuan, 191m2",24500000000.0,128000000.0,191.0,house,"143 Duong Quang Trung, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-14,20.993431,105.801919
+"Bán townhouse Ngo Le Thanh Nghi, Nam Tu Liem, 198m2",16800000000.0,85000000.0,198.0,townhouse,"170 Ngo Le Thanh Nghi, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-02-20,20.983773,105.80029
+"Bán apartment Ngo Hoang Dao Thuy, Thanh Xuan, 199m2",29000000000.0,146000000.0,199.0,apartment,"144 Ngo Hoang Dao Thuy, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-21,20.990482,105.806748
+"Bán land Duong Nguyen Trai, Ha Dong, 164m2",11400000000.0,69000000.0,164.0,land,"93 Duong Nguyen Trai, Ha Dong, Hà Nội",Ha Dong,2026-01-30,20.965333,105.767505
+"Bán apartment Pho Le Van Luong, Dong Da, 154m2",14500000000.0,94000000.0,154.0,apartment,"20 Pho Le Van Luong, Dong Da, Hà Nội",Dong Da,2026-02-01,21.017409,105.820734
+"Bán townhouse Pho Le Thanh Nghi, Dong Da, 164m2",9600000000.0,59000000.0,164.0,townhouse,"97 Pho Le Thanh Nghi, Dong Da, Hà Nội",Dong Da,2026-02-19,21.022562,105.825318
+"Bán land Ngo To Hieu, Dong Da, 189m2",16600000000.000002,88000000.0,189.0,land,"94 Ngo To Hieu, Dong Da, Hà Nội",Dong Da,2025-12-14,21.011247,105.823543
+"Bán apartment Pho Hoang Dao Thuy, Ha Dong, 102m2",16300000000.0,159000000.0,102.0,apartment,"121 Pho Hoang Dao Thuy, Ha Dong, Hà Nội",Ha Dong,2026-02-14,20.9559,105.752554
+"Bán townhouse Hem Khuat Duy Tien, Thanh Xuan, 142m2",23400000000.0,164000000.0,142.0,townhouse,"136 Hem Khuat Duy Tien, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-16,20.993426,105.806063
+"Bán house Hem Nguyen Xi, Dong Da, 65m2",7000000000.0,108000000.0,65.0,house,"142 Hem Nguyen Xi, Dong Da, Hà Nội",Dong Da,2026-02-25,21.016335,105.82441
+"Bán apartment Duong Pham Van Dong, Ha Dong, 102m2",6800000000.0,67000000.0,102.0,apartment,"132 Duong Pham Van Dong, Ha Dong, Hà Nội",Ha Dong,2026-02-20,20.960767,105.755809
+"Bán house Hem Nguyen Trai, Nam Tu Liem, 145m2",18800000000.0,130000000.0,145.0,house,"102 Hem Nguyen Trai, Nam Tu Liem, Hà Nội",Nam Tu Liem,2026-01-05,20.982234,105.801784
+"Bán house Duong Quang Trung, Thanh Xuan, 125m2",12600000000.0,100000000.0,125.0,house,"183 Duong Quang Trung, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-17,20.989886,105.809456
+"Bán apartment Hem Pham Van Dong, Thanh Xuan, 103m2",16600000000.000002,161000000.0,103.0,apartment,"158 Hem Pham Van Dong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-03-10,20.994331,105.802601
+"Bán villa Hem Quang Trung, Dong Da, 68m2",12100000000.0,178000000.0,68.0,villa,"199 Hem Quang Trung, Dong Da, Hà Nội",Dong Da,2026-02-02,21.018652,105.822725
+"Bán house Ngo Pham Van Dong, Thanh Xuan, 137m2",21700000000.0,158000000.0,137.0,house,"153 Ngo Pham Van Dong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-01,21.005609,105.814882
+"Bán land Ngo Le Thanh Nghi, Dong Da, 66m2",8000000000.0,122000000.0,66.0,land,"91 Ngo Le Thanh Nghi, Dong Da, Hà Nội",Dong Da,2026-02-08,21.029556,105.8339
+"Bán townhouse Ngo Khuat Duy Tien, Ha Dong, 51m2",9200000000.0,180000000.0,51.0,townhouse,"140 Ngo Khuat Duy Tien, Ha Dong, Hà Nội",Ha Dong,2026-01-05,20.966333,105.771315
+"Bán land Duong Hoang Dao Thuy, Ha Dong, 150m2",9000000000.0,60000000.0,150.0,land,"192 Duong Hoang Dao Thuy, Ha Dong, Hà Nội",Ha Dong,2026-03-08,20.971433,105.777124
+"Bán villa Duong Le Van Luong, Thanh Xuan, 198m2",14500000000.0,73000000.0,198.0,villa,"12 Duong Le Van Luong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-01-24,20.994308,105.804258
+"Bán apartment Pho Quang Trung, Ha Dong, 148m2",24800000000.0,168000000.0,148.0,apartment,"184 Pho Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-01-11,20.969708,105.779142
+"Bán townhouse Duong Khuat Duy Tien, Dong Da, 81m2",4600000000.0,57000000.0,81.0,townhouse,"102 Duong Khuat Duy Tien, Dong Da, Hà Nội",Dong Da,2025-12-31,21.026848,105.82965
+"Bán townhouse Ngo Truong Chinh, Ha Dong, 78m2",9200000000.0,118000000.0,78.0,townhouse,"85 Ngo Truong Chinh, Ha Dong, Hà Nội",Ha Dong,2026-02-04,20.973027,105.789026
+"Bán land Duong Le Van Luong, Dong Da, 132m2",20700000000.0,157000000.0,132.0,land,"128 Duong Le Van Luong, Dong Da, Hà Nội",Dong Da,2025-12-12,21.024895,105.824496
+"Bán land Ngo To Hieu, Ha Dong, 98m2",6700000000.0,69000000.0,98.0,land,"155 Ngo To Hieu, Ha Dong, Hà Nội",Ha Dong,2026-02-15,20.973939,105.789378
+"Bán townhouse Hem Le Thanh Nghi, Ha Dong, 113m2",13400000000.0,119000000.0,113.0,townhouse,"184 Hem Le Thanh Nghi, Ha Dong, Hà Nội",Ha Dong,2026-01-15,20.96935,105.774821
+"Bán villa Hem Hoang Dao Thuy, Dong Da, 40m2",5400000000.0,136000000.0,40.0,villa,"164 Hem Hoang Dao Thuy, Dong Da, Hà Nội",Dong Da,2026-03-03,21.015318,105.820812
+"Bán house Pho Le Thanh Nghi, Dong Da, 161m2",14200000000.0,88000000.0,161.0,house,"174 Pho Le Thanh Nghi, Dong Da, Hà Nội",Dong Da,2026-01-13,21.023869,105.82425
+"Bán townhouse Hem Le Thanh Nghi, Dong Da, 195m2",26400000000.0,135000000.0,195.0,townhouse,"9 Hem Le Thanh Nghi, Dong Da, Hà Nội",Dong Da,2025-12-23,21.02551,105.831188
+"Bán house Pho Khuat Duy Tien, Dong Da, 125m2",19400000000.0,155000000.0,125.0,house,"94 Pho Khuat Duy Tien, Dong Da, Hà Nội",Dong Da,2026-01-19,21.015232,105.825591
+"Bán apartment Hem Khuat Duy Tien, Thanh Xuan, 59m2",3200000000.0,54000000.0,59.0,apartment,"100 Hem Khuat Duy Tien, Thanh Xuan, Hà Nội",Thanh Xuan,2025-12-29,20.993196,105.803497
+"Bán villa Duong Thai Ha, Dong Da, 144m2",14400000000.0,100000000.0,144.0,villa,"126 Duong Thai Ha, Dong Da, Hà Nội",Dong Da,2026-02-13,21.020594,105.823082
+"Bán house Duong Truong Chinh, Dong Da, 74m2",11300000000.0,152000000.0,74.0,house,"89 Duong Truong Chinh, Dong Da, Hà Nội",Dong Da,2025-12-10,21.019586,105.821592
+"Bán apartment Duong Khuat Duy Tien, Dong Da, 106m2",9300000000.0,88000000.0,106.0,apartment,"58 Duong Khuat Duy Tien, Dong Da, Hà Nội",Dong Da,2026-02-23,21.0229,105.823323
+"Bán townhouse Duong Pham Van Dong, Thanh Xuan, 156m2",8300000000.000001,53000000.0,156.0,townhouse,"142 Duong Pham Van Dong, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-22,21.009537,105.816394
+"Bán villa Hem To Hieu, Ha Dong, 131m2",21000000000.0,160000000.0,131.0,villa,"148 Hem To Hieu, Ha Dong, Hà Nội",Ha Dong,2026-03-01,20.970074,105.766526
+"Bán villa Duong Le Van Luong, Dong Da, 145m2",23200000000.0,160000000.0,145.0,villa,"200 Duong Le Van Luong, Dong Da, Hà Nội",Dong Da,2025-12-30,21.017579,105.823139
+"Bán villa Ngo Quang Trung, Ha Dong, 63m2",9800000000.0,156000000.0,63.0,villa,"133 Ngo Quang Trung, Ha Dong, Hà Nội",Ha Dong,2026-02-19,20.963702,105.767142
+"Bán villa Duong Quang Trung, Thanh Xuan, 87m2",11500000000.0,132000000.0,87.0,villa,"65 Duong Quang Trung, Thanh Xuan, Hà Nội",Thanh Xuan,2026-02-13,20.997817,105.811581
+"Bán villa Ngo Khuat Duy Tien, Ha Dong, 190m2",22700000000.0,120000000.0,190.0,villa,"165 Ngo Khuat Duy Tien, Ha Dong, Hà Nội",Ha Dong,2026-02-17,20.966651,105.763196
+"Bán villa Ngo Nguyen Trai, Ha Dong, 198m2",25200000000.0,127000000.0,198.0,villa,"21 Ngo Nguyen Trai, Ha Dong, Hà Nội",Ha Dong,2026-03-05,20.970533,105.767234
+"Bán land Ngo Pham Van Dong, Ha Dong, 83m2",15600000000.0,188000000.0,83.0,land,"161 Ngo Pham Van Dong, Ha Dong, Hà Nội",Ha Dong,2025-12-31,20.965168,105.763117
